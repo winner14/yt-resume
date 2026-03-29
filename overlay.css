@@ -1,0 +1,141 @@
+/* ─── YT Resumé · overlay.css ─────────────────────────────────────────── */
+
+.ytresume-overlay {
+  position: absolute;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+  font-family: "YouTube Sans", "Roboto", sans-serif;
+}
+
+.ytresume-overlay.ytresume-show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: all;
+}
+
+.ytresume-overlay.ytresume-hide {
+  opacity: 0;
+  transform: translateX(-50%) translateY(10px);
+  pointer-events: none;
+}
+
+.ytresume-card {
+  background: rgba(15, 15, 15, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 20px 24px 16px;
+  min-width: 300px;
+  max-width: 360px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255,255,255,0.05);
+  color: #fff;
+  text-align: center;
+  backdrop-filter: blur(12px);
+}
+
+.ytresume-icon {
+  font-size: 22px;
+  margin-bottom: 6px;
+  opacity: 0.85;
+}
+
+.ytresume-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+
+.ytresume-video-name {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 4px;
+  font-weight: 500;
+  max-width: 280px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ytresume-subtitle {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 16px;
+}
+
+.ytresume-time {
+  color: #ff4444;
+  font-weight: 600;
+}
+
+.ytresume-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.ytresume-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+  font-family: inherit;
+  letter-spacing: 0.01em;
+}
+
+.ytresume-btn:active {
+  transform: scale(0.97);
+}
+
+.ytresume-btn-resume {
+  background: #ff0000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ytresume-btn-resume:hover {
+  background: #e00000;
+}
+
+.ytresume-btn-restart {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.ytresume-btn-restart:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.ytresume-badge {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 12px;
+  font-weight: 700;
+  min-width: 18px;
+  text-align: center;
+}
+
+.ytresume-progress {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.ytresume-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #ff0000;
+  border-radius: 2px;
+}
